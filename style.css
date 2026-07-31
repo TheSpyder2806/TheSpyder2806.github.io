@@ -1,0 +1,214 @@
+body{
+	background-image:url("https://img.freepik.com/premium-photo/natural-background-with-mountains-landscape-gradient_974629-94996.jpg");
+	background-size:cover;
+	background-attachment:fixed;
+	background-position:center;
+	display: grid;
+	grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+	grid-template-rows: 50px 50px 50px 50px 50px 50px 50px 50px 50px 50px 50px 50px 50px 50px 50px 50px 50px 50px 50px 50px 50px 50px 50px 50px 50px 50px 50px 50px 50px 50px 50px 50px 50px 50px 50px 50px 50px 50px 50px 50px 50px 50px 50px 50px 50px 50px 50px 50px 50px 50px  ;
+}
+h1{padding-left:475px;padding-right:300px}
+.header1{grid-column:1/50;grid-row:1/3;background-color:white;}
+nav{grid-column:1/50;grid-row:3/4;background-color:white;}
+main{grid-column:1/50;grid-row:5/30;}
+fieldset{background-color:white;margin:1px}
+.navbar{display:flex;
+flex-wrap:wrap;
+justify-content:centre;}
+
+.nav{
+	margin-left:10px;margin-right:10px;margin-bottom:10px;padding:5px;
+	text-align:center;
+	}
+.nav1{flex:1; width:20%}
+.nav2{flex:1; width:20%}
+.nav3{flex:1; width:20%}
+.nav4{flex:1; width:20%}
+.nav5{flex:1; width:20%}
+
+
+.page{
+display:flex;
+flex-wrap:wrap;
+justify-content:centre;}
+.pages{	margin-left:10px;margin-right:10px;margin-bottom:10px;padding:5px;
+	background-color:#FFE5B4;
+	text-align:center;
+border:1px solid black}
+.pages1{flex:100%;}
+.pages2{flex:100%;}
+.pages3{flex:100%;}
+
+#game{
+    width: 500px;
+    height: 200px;
+    border: 1px solid black;
+    margin: auto;
+}
+
+
+#character{
+    width: 20px;
+    height: 50px;
+    background-color: red;
+    position: relative;
+    top: 150px;
+}
+
+@keyframes jump{
+    0%{top: 150px;}
+    30%{top: 100px;}
+    70%{top: 100px;}
+    100%{top: 150px;}
+}
+
+
+.animate{
+    animation: jump 300ms linear;
+}
+
+#block{
+    width: 20px;
+    height: 20px;
+    background-color: blue;
+    position: relative;
+    top: 130px;
+    left: 480px;
+    animation: block 1s infinite linear;
+}
+
+@keyframes block{
+    0%{left: 500px;} 
+    100%{left: -20px;}
+}
+
+@media(min-width: 1280px){
+    body {
+        grid-template-columns: repeat(40, 1fr);
+        grid-template-rows: repeat(80, 50px);
+	}
+
+	.header1,
+    nav,
+    main{
+        width:100%;
+    }
+
+    h1{
+        padding:10px;
+        text-align:center;
+        font-size:28px;
+    }
+
+    .navbar{
+        display:flex;
+        flex-direction:column;
+        align-items:stretch;
+    }
+
+    .nav{
+        margin:5px 0;
+        width:100%;
+    }
+
+    .nav1,
+    .nav2,
+    .nav3,
+    .nav4,
+    .nav5{
+        width:100%;
+        flex:none;
+    }
+
+    .page{
+        display:flex;
+        flex-direction:column;
+    }
+
+    .pages{
+        width:100%;
+        box-sizing:border-box;
+    }
+
+    fieldset{
+        width:100%;
+        box-sizing:border-box;
+    }
+
+    #game{
+        width:100%;
+        max-width:500px;
+        margin:auto;
+    }
+
+    img{
+        max-width:100%;
+        height:auto;
+    }
+@media (max-width: 800px) {
+
+    body{
+		grid-template-columns: repeat(20, 1fr); 
+        display:block;
+        margin:0;
+        padding:10px;
+    }
+
+    .header1,
+    nav,
+    main{
+        width:100%;
+    }
+
+    h1{
+        padding:10px;
+        text-align:center;
+        font-size:28px;
+    }
+
+    .navbar{
+        display:flex;
+        flex-direction:column;
+        align-items:stretch;
+    }
+
+    .nav{
+        margin:5px 0;
+        width:100%;
+    }
+
+    .nav1,
+    .nav2,
+    .nav3,
+    .nav4,
+    .nav5{
+        width:100%;
+        flex:none;
+    }
+
+    .page{
+        display:flex;
+        flex-direction:column;
+    }
+
+    .pages{
+        width:100%;
+        box-sizing:border-box;
+    }
+
+    fieldset{
+        width:100%;
+        box-sizing:border-box;
+    }
+
+    #game{
+        width:100%;
+        max-width:500px;
+        margin:auto;
+    }
+
+    img{
+        max-width:100%;
+        height:auto;
+    }
+}

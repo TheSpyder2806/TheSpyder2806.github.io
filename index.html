@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+	<meta charset="UTF-8">
+	<title>Alexisabum.com.sg</title>
+	<link   href="css\style.css" type="text/css" rel="stylesheet">
+	<script src="main.js" defer></script>
+</head>
+
+<body>
+	<header class="header1">
+		<h1>Electrical Circuits</h1>
+	</header>
+	<nav class="navbar">
+		<div  class="nav nav1">
+		<button id="page1btn">slide 1</button>
+		</div>
+		<div class="nav nav2">
+		<button id="page2btn" >slide 2</button>
+		</div>
+		<div class="nav nav3">
+		<button id="page3btn">slide 3</button>
+		</div>
+		<div class="nav nav4">
+		<button id="page4btn">Game</button>
+		</div>
+		<div class="nav nav5">
+		<button id="page5btn">Quiz</button>
+		</div>
+		
+	</nav>
+	<main class="pagecontainer">
+		 <section  class="page" id="page1">
+			<header class="pages pages1">
+				<h2>Direct Current</h2>
+			</header>
+			<article class="pages pages2">
+				<header>
+					<h3>Flow of current</h3>
+				</header>
+				<h4>Electron Flow:</h4>
+				<p>-Electron flow's current comes from the negative side of the battery to the positive end of the battery</h3>
+				<h4>Conventional Current</h4>
+				<p>-The current from conventional current flows from the positive end of the battery to the negative end</p>
+			</article>
+			<article class="pages pages3">
+				<header>
+					<h3>Parallel Vs Seriees</h3>
+				</header>
+				<h4>parallel circuits</h4>
+				<p>-Parallel circuits have the same potential difference between every component</p>
+				<p>-The current is split for every component</p>
+				<h4>series circuit</h4>
+				<p>-the current is the same for all components</p>
+				<p>-the potention difference is equal to the Electromotive force</p>
+			</article>
+		</section>
+		<section class="page" id="page2">
+			<header class="pages pages1">
+				<h2>Alternating Current</h2>
+			</header>
+			<article class="pages pages2">
+				<header>
+					<h3>Laws of induction</h3>
+				</header>
+				<h4>Faraday's Law</h4>
+				<p>-This law states that, the rate of change of magnetic flux is directly proporitionate to the amount of induced current</p>
+				<h4>Lenz's law</h4>
+				<p>-The current induced will always oppose the change in magnetic flux that produced it</p>
+			</article>
+			<article class="pages pages3">
+				<header>
+					<h3>circuit model</h3>
+				</header>
+				<img src="images\Alternatingcurrentmodel.jpg" width="30%">
+				<a href="https://www.johnacademy.co.uk"> image from here</a>
+				<p>-the slip rings allow constant rotation</p>
+				<p>-the graphite brush allows for constant contact  with the slip rings allowing for current to flow through the wires consistently</p>
+			</article>
+		</section>
+		<section class="page" id="page3">
+			<header class="pages pages1">
+				<h2>Formulas and rules</h2>
+			</header>
+			<article class="pages pages2">
+				<header>
+					<h3>Formulas</h3>
+				</header>
+				<p>Work done = Force x Distance</p>
+				<p>Power = Work done/time</p>
+				<p>Voltage = Resistence x Current</p>
+			</article>
+			<article class="pages pages3">
+				<header>
+					<h3>Rules</h3>
+				</header>
+				<img src="images\Rulesofthumb.png" width="30%">
+				<a href="https://www.slideshare.net">image from here</a>
+			</article>
+		</section>
+		<section class="page" id="page4">
+			<header>
+				<h2>Game</h2>
+			</header>
+			<div id="game">
+				<div id="character" class="animate"		></div>
+				<div id="block"></div>
+			</div>
+		</section>	
+		<section class="page" id="page5">
+			<header class="pages pages1">
+				<h2>quiz</h2>
+			</header>
+			<fieldset>
+				<ul><h3>what is faraday's law</h3>
+					<li><input type="radio" name="q1" value="a">The rate of change of magnetic flux is directly proportionate to the amount of induced current</input></li>
+					<li><input type="radio" name="q1" value="b">The rate of change of magnetic flux is indirectly proportionate to the amount of induced current</input></li>
+					<li><input type="radio" name="q1" value="c">The rate of change of magnetic flux is directly proportionate to the induced emf</input></li>
+					<li><input type="radio" name="q1" value="d">The rate of change of magnetic flux is indirectly proportionate to the induced emf</input></li>
+				</ul>
+			</fieldset>
+			<fieldset>
+				<h3>what is the purpose of slip rings</h3>
+				<ul>
+					<li><input type="radio" name="q2" value="a">Constant contact with slip ring</input></li>
+					<li><input type="radio" name="q2" value="b">Constant contact with wire</input></li>
+					<li><input type="radio" name="q2" value="c">constant contact with the magnets</input></li>
+					<li><input type="radio" name="q2" value="d">10% off coffee tuesday</input></li>
+				</ul>
+			</fieldset>
+			<fieldset>
+				<h3>what is the formula for Voltage</h3>
+				<ul>
+					<li><input type="radio" name="q3" value="a">Voltage = Voltage x 1</input></li>
+					<li><input type="radio" name="q3" value="b">Voltage = Voltage/1</input></li>
+					<li><input type="radio" name="q3" value="c">voltage = resistance x current</input></li>
+					<li><input type="radio" name="q3" value="d">Voltage = voltage + 1 - 1</input></li>
+				</ul>
+			</fieldset>
+			<article class="pages pages2">
+				<button id="btnSubmit">submit quiz</button>
+				<h3 id="scorebox">Not submitted</h3>
+			</article>
+		</section>
+		
+	</main>
+</body>
+</html> 
